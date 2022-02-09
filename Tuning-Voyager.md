@@ -2,10 +2,10 @@
 
 # Overview
 Currently, we offer two implementations for tuning Voyager:
-1. [HTCondor](https://research.cs.wisc.edu/htcondor/)
-2. [Ray Tune](https://docs.ray.io/en/latest/tune/index.html) (Preferred)
+1. [Ray Tune](https://docs.ray.io/en/latest/tune/index.html) (Preferred)
+2. [HTCondor](https://research.cs.wisc.edu/htcondor/)
 
-The HTCondor implementation only supports parameter *sweeps*, but is much easier to get up and running (i.e. using a university HTCondor cluster). Ray Tune has some set-up overhead (need to set up a [Ray cluster](https://docs.ray.io/en/latest/cluster/index.html)), but is more flexible and powerful.
+Ray Tune has some set-up overhead (need to set up a [Ray cluster](https://docs.ray.io/en/latest/cluster/index.html)), but is more flexible and powerful. HTCondor only supports parameter *sweeps*, but is much easier to get up and running (i.e. using a university HTCondor cluster). 
 
 Our Ray Tune implementation offers the following features:
 1. Tuning many parameters through Bayesian optimization
